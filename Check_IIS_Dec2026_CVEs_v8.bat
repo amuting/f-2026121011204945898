@@ -3,8 +3,8 @@ REM ==========================================================================
 REM  Tool    : IIS CVE-2026-142748 (NemesIIS) / CVE-2026-145705 (IIS2Bleed) checker
 REM  Vendor  : CHT Security Co., Ltd.
 REM  Version : Rev.8 (2026-12-10)
-REM  Usage   : Check_IIS_Dec2026_CVEs_v7.bat            (interactive)
-REM            Check_IIS_Dec2026_CVEs_v7.bat /nopause   (mass deployment)
+REM  Usage   : Check_IIS_Dec2026_CVEs_v8.bat            (interactive)
+REM            Check_IIS_Dec2026_CVEs_v8.bat /nopause   (mass deployment)
 REM  Exit    : 0=all patched 1=missing update 2=no patch data
 REM            3=pending reboot 9=error
 REM  NOTE    : Save as UTF-8 WITHOUT BOM. Keep this batch section ASCII-only;
